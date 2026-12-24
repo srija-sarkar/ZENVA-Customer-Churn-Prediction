@@ -2,6 +2,10 @@
 
 ZENVA is a web-based customer churn analysis and prediction project. It combines a React frontend, a FastAPI backend, a saved machine-learning pipeline, and a database-backed prediction history.
 
+## Dashboard Preview
+
+![ZENVA Dashboard](./image%283%29.webp)
+
 ## Features
 
 - **Customer churn prediction:** accepts customer attributes and returns a prediction, churn probability, and Low / Medium / High risk level.
